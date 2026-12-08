@@ -1,10 +1,6 @@
 # LAPORAN PRAKTIKUM BAB 7
 ## Monitoring Resource dengan Prometheus, cAdvisor, Node Exporter, dan Grafana
 
-**Nama:** Divana Syifa  
-**NIM:** 3126640017  
-**Mata Kuliah:** DevSecOps
-
 ---
 
 ## 1. Tujuan
